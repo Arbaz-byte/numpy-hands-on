@@ -1,7 +1,7 @@
 # NumPy Hands‑On Practice
 
-**Date & Time:** 2026-05-18  
-**Environment:** WSL (Ubuntu) + Python 3.12
+**Date :** 2026-05-18  
+
 
 ## Description
 This notebook (`numpy_hands_on.ipynb`) covers:
